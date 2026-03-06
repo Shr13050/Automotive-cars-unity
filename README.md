@@ -1,4 +1,4 @@
-# Automotive Interactive Showcase
+﻿# Automotive Interactive Showcase
 ## AI-Powered Car Customization Experience | Unity Project
 
 ---
@@ -54,9 +54,7 @@ An interactive car showcase built with Unity that allows users to modify car col
 
 ### Generative AI Integration
 - 5 AI themes - Sporty, Luxury, Classic, Futuristic, Offroad
-- 25+ curated fallback configurations - Theme-based presets for reliable offline/demo use
 - Hugging Face chat-completions API support (optional)
-- Built-in fallback mode - Works without API key and also handles API failures safely
 - AI suggestion cards - Color preview, name, description, finish type, and Apply button
 - Real-time application - Click Apply and watch the selected car transition
 
